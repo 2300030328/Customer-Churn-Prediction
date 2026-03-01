@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.exe
+*.h5
+*.pkl
+*.joblib
+*.csv
+*.zip
