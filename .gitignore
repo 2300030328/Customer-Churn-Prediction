@@ -9,4 +9,6 @@ __pycache__/
 *.pkl
 *.joblib
 *.csv
+*.pkl
+*.h5
 *.zip
